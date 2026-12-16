@@ -1,0 +1,12 @@
+{
+  "passos": [
+    {"tipo": "variavel", "nome": "cidade", "valor": "Recife", "constante": true},
+    {"tipo": "variavel", "nome": "temperaturas", "valor": [28, 31, 29, 33]},
+    {"tipo": "lista", "nome": "temperaturas", "metodo": "filter-pares"},
+    {"tipo": "funcao", "nome": "dobra", "parametros": ["a"], "operacao": "dobra"},
+    {"tipo": "chamada", "funcao": "dobra", "argumentos": [21], "guardar_em": "dobro"},
+    {"tipo": "console", "modelo": "Em {cidade}, o dobro de 21 é {dobro}."},
+    {"tipo": "dom", "elemento": "#titulo", "propriedade": "textContent",
+     "modelo": "Temperaturas pares em {cidade}: {temperaturas}"}
+  ]
+}
